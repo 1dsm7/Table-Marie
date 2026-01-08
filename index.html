@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Table de Marie - Restaurant Carcassonne</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <div class="logo-text">La <span>T</span>able de Marie</div>
+        <a href="tel:0468000000" class="btn-reserve">Réserver</a>
+    </nav>
+
+    <header>
+        <h1>Cuisine de Cœur<br>& Cadre d'Exception</h1>
+        <p class="subtitle">Au cœur des pierres, la finesse dans l'assiette.</p>
+        <a href="#menu" class="btn-reserve" style="background: transparent; border: 1px solid white; padding: 12px 30px;">Voir la Carte</a>
+    </header>
+
+    <section class="concept">
+        <h2 class="section-title">L'Esprit du Lieu</h2>
+        <p>
+            Entre nos murs en pierres apparentes et sous nos poutres centenaires, nous vous proposons une cuisine qui allie tradition et créativité. 
+            Des produits frais, des dressages soignés et une ambiance chaleureuse : bienvenue à la maison.
+        </p>
+    </section>
+
+    <section id="menu" class="menu-section">
+    <div class="container">
+        <h3 class="menu-title" style="color:var(--dark); text-align:center; margin-bottom:40px;">~ Notre Carte ~</h3>
+        
+        <div class="cards-grid">
+            
+            <div class="menu-card" onclick="openModal('modal-tapas')">
+                <div class="card-bg" style="background-image: url('IMG_0125.png');"></div>
+                <div class="card-overlay">
+                    <h3>Formules & Tapas</h3>
+                    <span>Voir le détail +</span>
+                </div>
+            </div>
+
+            <div class="menu-card" onclick="openModal('modal-entrees')">
+                <div class="card-bg" style="background-image: url('Image 6.jpeg');"></div>
+                <div class="card-overlay">
+                    <h3>Les Entrées</h3>
+                    <span>Voir le détail +</span>
+                </div>
+            </div>
+
+            <div class="menu-card" onclick="openModal('modal-plats')">
+                <div class="card-bg" style="background-image: url('Image 7.jpeg');"></div>
+                <div class="card-overlay">
+                    <h3>Les Plats</h3>
+                    <span>Voir le détail +</span>
+                </div>
+            </div>
+
+            <div class="menu-card" onclick="openModal('modal-desserts')">
+                <div class="card-bg" style="background-image: url('Image 1.jpeg');"></div>
+                <div class="card-overlay">
+                    <h3>Les Desserts</h3>
+                    <span>Voir le détail +</span>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <div id="modal-tapas" class="modal">
+        <div class="modal-content blackboard">
+            <span class="close-btn" onclick="closeModal('modal-tapas')">&times;</span>
+            <h3 class="category-title">Formules & Tapas</h3>
+            
+            <div class="menu-box" style="border-color:white; margin-bottom:30px;">
+                <div class="dish-name" style="justify-content:center; color:var(--terracotta);">MENU TRADITION ~ 34€</div>
+                <div class="dish-desc" style="text-align:center;">Entrée + Plat + Dessert</div>
+                <div class="dish-name" style="justify-content:center; margin-top:10px;">Formule ~ 28€</div>
+                <div class="dish-desc" style="text-align:center;">Entrée + Plat OU Plat + Dessert</div>
+            </div>
+
+            <div class="menu-item"><div class="dish-name">Accras de Morue (8p) <span class="dish-price">12€</span></div></div>
+            <div class="menu-item"><div class="dish-name">Tempura de Gambas <span class="dish-price">14€</span></div></div>
+            <div class="menu-item"><div class="dish-name">Planche Mixte <span class="dish-price">20€</span></div></div>
+            <div class="menu-item"><div class="dish-name">Burrata & Jambon <span class="dish-price">17€</span></div></div>
+        </div>
+    </div>
+
+    <div id="modal-entrees" class="modal">
+        <div class="modal-content blackboard">
+            <span class="close-btn" onclick="closeModal('modal-entrees')">&times;</span>
+            <h3 class="category-title">Les Entrées</h3>
+            
+            <div class="menu-item">
+                <div class="dish-name">L'Œuf Parfait <span class="dish-price">15€</span></div>
+                <div class="dish-desc">Piperade, chiffonnade de jambon Serrano.</div>
+            </div>
+            <div class="menu-item">
+                <div class="dish-name">Saumon Gravlax <span class="dish-price">18€</span></div>
+                <div class="dish-desc">Mayonnaise au miel maison.</div>
+            </div>
+            <div class="menu-item">
+                <div class="dish-name">Cannellonis au Foie Gras <span class="dish-price">20€</span></div>
+                <div class="dish-desc">Carbonara de truffade.</div>
+            </div>
+            <div class="menu-item">
+                <div class="dish-name">Salade de Harengs <span class="dish-price">15€</span></div>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-plats" class="modal">
+        <div class="modal-content blackboard">
+            <span class="close-btn" onclick="closeModal('modal-plats')">&times;</span>
+            <h3 class="category-title">Les Plats</h3>
+            
+            <div class="menu-item">
+                <div class="dish-name">Le Cassoulet Complet <span class="dish-price">24€</span></div>
+                <div class="dish-desc" style="color:var(--terracotta);">★ Spécialité Régionale (25min)</div>
+            </div>
+            <div class="menu-item">
+                <div class="dish-name">Suprême de Pintade <span class="dish-price">28€</span></div>
+                <div class="dish-desc">Ravioles d'asperges, sauce foie gras.</div>
+            </div>
+            <div class="menu-item">
+                <div class="dish-name">Poisson du Moment <span class="dish-price">24€</span></div>
+                <div class="dish-desc">Risotto, pancetta et velouté.</div>
+            </div>
+            <div class="menu-item">
+                <div class="dish-name">Burger du Chef <span class="dish-price">20€</span></div>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-desserts" class="modal">
+        <div class="modal-content blackboard">
+            <span class="close-btn" onclick="closeModal('modal-desserts')">&times;</span>
+            <h3 class="category-title">Les Desserts (10€)</h3>
+            
+            <div class="menu-item"><div class="dish-name">Croustade aux Pommes</div></div>
+            <div class="menu-item"><div class="dish-name">Pavlova Fruits Rouges</div></div>
+            <div class="menu-item"><div class="dish-name">Moelleux au Chocolat</div></div>
+            <div class="menu-item"><div class="dish-name">Assiette de Fromages</div></div>
+        </div>
+    </div>
+</section>
+
+    <section class="gallery">
+        <h2 class="section-title" style="text-align: center; display:block;">L'Art de Dresser</h2>
+        <br>
+        <div class="grid">
+            <div class="photo-frame">
+                <img src="img/plat2.jpeg" alt="Plat gastronomique">
+            </div>
+            <div class="photo-frame">
+                <img src="img/entree.jpeg" alt="Poisson dressé">
+            </div>
+            <div class="photo-frame">
+                <img src="img/dessert.jpeg" alt="Entrée créative">
+            </div>
+        </div>
+    </section>
+
+    <section id="avis" class="reviews-section">
+        <h2 class="section-title" style="text-align: center; display:block;">Ils ont aimé</h2>
+        
+        <div class="reviews-grid">
+            <div class="review-card">
+                <div class="stars">★★★★★</div>
+                <p class="review-text">"Une merveille ! Le cassoulet est incroyable et le cadre avec les pierres apparentes est magnifique. Service au top."</p>
+                <div class="review-author">- Sophie L. (TripAdvisor)</div>
+            </div>
+
+            <div class="review-card">
+                <div class="stars">★★★★★</div>
+                <p class="review-text">"Bistronomie de haut vol. Les prix sont très corrects pour la qualité. Allez-y pour le menu tradition !"</p>
+                <div class="review-author">- Marc D. (Google)</div>
+            </div>
+
+            <div class="review-card">
+                <div class="stars">★★★★★</div>
+                <p class="review-text">"Petit restaurant chaleureux. On s'y sent comme à la maison. Pensez à réserver car c'est souvent complet."</p>
+                <div class="review-author">- Julie & Thomas</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="info-section">
+        <div class="info-container">
+            
+            <div class="info-text">
+                <h3>Nous Trouver</h3>
+                <p><i class="fas fa-map-marker-alt"></i> 12 Rue du Pont Vieux<br>11000 Carcassonne</p>
+                
+                <h3 style="margin-top: 30px;">Horaires</h3>
+                <p><strong>Mardi - Dimanche :</strong><br>12h00 - 14h00<br>19h00 - 21h30</p>
+                <p style="color: var(--terracotta); margin-top: 10px;">Fermé le Lundi</p>
+                
+                <a href="tel:0468000000" class="btn-reserve" style="margin-top: 20px; display: inline-block;">Appeler</a>
+            </div>
+
+            <div class="map-container">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2903.95678456789!2d2.358!3d43.210!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12ae2c3d4e5f6a7b%3A0x123456789abcdef!2s12%20Rue%20du%20Pont%20Vieux%2C%2011000%20Carcassonne!5e0!3m2!1sfr!2sfr!4v1620000000000!5m2!1sfr!2sfr" 
+                    width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="logo-text" style="color:white; margin-bottom:20px;">La <span>T</span>able de Marie</div>
+        
+        
+
+        <div class="footer-info"><i class="fas fa-map-marker-alt"></i> 12 Rue du Pont Vieux, 11000 Carcassonne</div>
+        <div class="footer-info"><i class="fas fa-phone"></i> 04 68 00 00 00</div>
+        
+        <div style="margin-top: 40px; border-top: 1px solid #333; padding-top: 20px; font-size: 0.7rem; color: #666;">
+            <p>&copy; 2026 La Table de Marie - Tous droits réservés</p>
+            <p>Conception : <span style="color:var(--terracotta);">Ton Nom / Agence Digitale</span></p>
+            <p style="margin-top:10px;"><a href="#" style="color:#666; text-decoration:none;">Mentions Légales</a> - <a href="#" style="color:#666; text-decoration:none;">Politique de Confidentialité</a></p>
+        </div>
+    </footer>
+
+    <script>
+        // Fonction pour ouvrir une modale spécifique
+        function openModal(modalId) {
+            document.getElementById(modalId).style.display = "flex";
+            // On empêche le fond de scroller quand la modale est ouverte
+            document.body.style.overflow = "hidden";
+        }
+
+        // Fonction pour fermer une modale spécifique
+        function closeModal(modalId) {
+            document.getElementById(modalId).style.display = "none";
+            // On remet le scroll
+            document.body.style.overflow = "auto";
+        }
+
+        // Fermer si on clique en dehors du menu (sur le fond noir)
+        window.onclick = function(event) {
+            if (event.target.classList.contains('modal')) {
+                event.target.style.display = "none";
+                document.body.style.overflow = "auto";
+            }
+        }
+    </script>
+</body> ```
+
+### Le Résultat
+Tu vas avoir 4 belles cartes.
+* L'image de tes Tapas pour la carte "Tapas".
+* L'image de ton Cassoulet (Image 7) pour "Les Plats".
+* Quand tu cliques, ça s'ouvre en grand par-dessus le site.
+
+C'est techniquement plus impressionnant pour le client. Dis-moi si ça marche bien au clic ! 🖱️
+</body>
+</html>
